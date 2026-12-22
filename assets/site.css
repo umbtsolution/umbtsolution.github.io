@@ -164,3 +164,45 @@ section p, .intro p { overflow-wrap: anywhere; }
 }
 .contact-box h2 { margin-bottom: 4px; }
 .contact-box p { margin: 6px 0 0; }
+
+/* Tema e Picmora: ngjyrat e lojës (bojë blu e errët, marigold, perëndim dielli).
+   Aktivizohet me <body class="theme-picmora">; faqet e tjera nuk preken. */
+.theme-picmora {
+  --bg: #e9edf1;
+  --surface: #ffffff;
+  --text: #16202a;
+  --muted: #526170;
+  --line: #d5dce3;
+  --brand: #1f6b75;
+  --brand-ink: #16202a;
+  --gold: #e09a00;
+  --marigold: #ffb627;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-picmora {
+    --bg: #10161c;
+    --surface: #1c262f;
+    --text: #f1f4f6;
+    --muted: #9dacb8;
+    --line: #2a3641;
+    --brand: #ffb627;
+    --gold: #ffb627;
+  }
+}
+.theme-picmora .hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 160' preserveAspectRatio='none'%3E%3Cpath d='M0 160V96L180 40l140 70 120-46 200 96z' fill='%23358a92' fill-opacity='.35'/%3E%3Cpath d='M520 160l250-118 180 74 250-58v102z' fill='%2322707a' fill-opacity='.45'/%3E%3Cpath d='M0 160v-30l420-40 380 46 400-26v50z' fill='%231b5964' fill-opacity='.7'/%3E%3C/svg%3E") bottom / 100% 90px no-repeat,
+    radial-gradient(42% 120% at 88% -10%, rgba(255, 208, 110, .55) 0%, rgba(255, 161, 96, .28) 38%, rgba(255, 161, 96, 0) 70%),
+    linear-gradient(180deg, #1d2a36 0%, #16202a 100%);
+  padding-bottom: 72px;
+}
+.theme-picmora .eyebrow { color: var(--marigold); }
+.theme-picmora .app-icon { box-shadow: 0 10px 28px rgba(0, 0, 0, .45); }
+.theme-picmora .button { background: var(--marigold); color: #16202a; }
+.theme-picmora h2 .num { color: var(--gold); }
+.theme-picmora .intro { border-left: 4px solid var(--marigold); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-picmora .button { color: #16202a; }
+}
